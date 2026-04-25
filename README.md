@@ -56,7 +56,7 @@ SEL is a Swiss energy community platform (Eigenverbrauchsgemeinschaft / EWG) tha
 ### Via HACS (recommended)
 
 1. Open HACS → Integrations → ⋮ → Custom repositories
-2. Add `https://github.com/janiksteiner/hacs-sel-energy` as **Integration**
+2. Add `https://github.com/Muggeseckli/hacs-sel-energy` as **Integration**
 3. Search for "SEL Energy" and install
 4. Restart Home Assistant
 
@@ -120,7 +120,7 @@ Tariff changes apply to future data only — historical cost statistics are not 
 
 ## Contributing
 
-Issues and pull requests are welcome at [github.com/janiksteiner/hacs-sel-energy](https://github.com/janiksteiner/hacs-sel-energy).
+Issues and pull requests are welcome at [github.com/Muggeseckli/hacs-sel-energy](https://github.com/Muggeseckli/hacs-sel-energy).
 
 ---
 
