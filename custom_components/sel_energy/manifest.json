@@ -1,0 +1,12 @@
+{
+  "domain": "sel_energy",
+  "name": "SEL Energy",
+  "version": "1.0.0",
+  "documentation": "https://github.com/janiksteiner/hacs-sel-energy",
+  "issue_tracker": "https://github.com/janiksteiner/hacs-sel-energy/issues",
+  "codeowners": ["@janiksteiner"],
+  "requirements": [],
+  "dependencies": ["recorder"],
+  "iot_class": "cloud_polling",
+  "config_flow": true
+}

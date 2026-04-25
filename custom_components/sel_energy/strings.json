@@ -1,0 +1,22 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Set up SEL Energy",
+        "description": "Enter your credentials from the SEL portal (portal.sel.energy)",
+        "data": {
+          "email": "E-Mail",
+          "password": "Password",
+          "community_id": "Community ID (from the portal URL, e.g. 98)"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Invalid e-mail or password",
+      "cannot_connect": "Failed to connect to SEL portal"
+    },
+    "abort": {
+      "already_configured": "SEL Energy is already configured"
+    }
+  }
+}
